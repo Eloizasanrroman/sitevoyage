@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agencia de viagem - Voyage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+  </style>
+</head>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: rgb(244, 244, 255);
+        color: rgb(105, 136, 171);
+        font-family:cursive;
+    }
+
+    header {
+        background-color: rgb(136, 182, 226);
+        color: rgb(255, 255, 255);
+        text-align: center;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+
+    header h1 {
+        font-size: 40px;
+        margin-bottom: 30px;
+        font-family: 'Dancing Script', sans-serif;
+    }
+
+    header p {
+        font-size: 20px;
+        font-family:monospace; 
+    }
+
+    main {
+        padding-top: 20px;
+        width: 400px;
+        margin: 0 auto;
+        color: rgb(255, 255, 255);
+    }
+
+    section {
+        background-color: rgb(136, 182, 226);
+        padding: 80px;
+        border-radius: 20px;
+        border: 1px solid;
+        margin-bottom: 20px;
+    }
+
+    ul {
+        list-style-type:initial;
+    }
+
+    footer {
+        background-color: rgb(136, 182, 226);
+        color:rgb(255, 255, 255);
+        text-align: center;
+        padding: 20px;
+        font-size: 20px;
+    }
+
+    a {
+        color:rgb(255, 255, 255);
+        text-decoration: underline;
+        cursor: pointer;
+    }
+
+    .buttons{
+    text-align: right;
+    margin-top: 20px;
+    margin-right: 20px;
+    }
+
+    .buttons-visualizacao {
+    font-size: 18px;
+    color: rgb(74, 99, 130);
+    font-family: cursive;
+    margin-left: 20px;
+    }
+
+    .modo-grade {
+        padding-top: 20px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .modo-grade section {
+        width: 30%;
+    }
+
+    .fundo-rosa {
+    background-color: rgb(255, 255, 255) ;
+    }
+</style>
+<body id="body">
+    <header>
+        <h1>
+            VOYAGE
+        </h1>
+        <p>
+            Agencia de viagens
+        </p>
+    </header>
+
+    <div class= "buttons"> 
+        <button class="buttons-visualizacao" onclick="mudarGrade()">Visualização de Grade</button>
+        <button class="buttons-visualizacao" onclick="mudarLista()">Vizualização de Lista</button>
+        <button class="buttons-visualizacao" onclick="mudarFundo()">Fundo</button>
+    </div>
+
+    <main id="principal">
+        <section>
+            <h2>
+                Voos para destinos inperdiveis
+            </h2>
+            <ul>
+                <li>
+                     <a href="https://media.staticontent.com/media/pictures/08223d5a-e691-4b1b-9e90-5d3008b09335" target="_blank">Dubai</a>
+                </li>
+                <li>
+                    <a href="https://luniverstours.com/wp-content/uploads/2021/08/guia-brasileiro-em-londres-guia-em-londres-passeios-em-londres-1.jpeg" target="_blank">Londres</a>
+                </li>
+                <li>
+                    <a href="https://www.costacruzeiros.com/content/dam/costa/costa-magazine/articles-magazine/travel/greece-travel/grecia_m.jpg.image.694.390.low.jpg" target="_blank">Grécia</a>
+                </li>
+                <li>
+                    <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1EnTi1g0N_jVlihyojJ8P3ayrta6yOv58vKD7R64Qc6KxUCBa9qGyPWirrokUgj7ypqk&usqp=CAU" target="_blank">Brasil</a>
+                </li>
+            </ul>
+                     <img src="https://media.istockphoto.com/id/155380716/pt/foto/avi%C3%A3o-comercial-sobre-nuvens-a-voar.jpg?s=612x612&w=0&k=20&c=Y7lYZjLNUI2V-1IbDyRhi4y92CC7tknmeTg7K63_9lE=" alt="Descrição da imagem 1" width="200" height="150" title="Clique para mais informações">
+        
+        </section>
+
+        <section>
+            <h2>
+                Hospedagem
+            </h2>
+            <ul>
+                <li>
+                    <a href="https://hotelfazendasaojoao.com.br/wp-content/uploads/2024/03/Novo-Projeto-20.jpg" target="_blank">Resort</a>
+                </li>
+                <li>
+                    <a href="https://content.skyscnr.com/m/761d17cc383eaa5d/original/Serhs_Grand_Hotel_Natal.jpg?resize=1800px:1800px&quality=100" target="_blank">Hotel</a>
+                </li>
+                <li>
+                    <a href="https://cdnm.westwing.com.br/glossary/uploads/br/2021/05/12044039/casa-de-praia-no-brasil-PINTEREST-VRBO-c-a612.jpg" target="_blank">Aluguel de casa</a>
+                </li>
+                <li>
+                    <a href="https://cf.bstatic.com/xdata/images/hotel/max1024x768/659071129.jpg?k=3ce21519e7f88e312962040f749446eecf1afbab5f10a1045174567e74c5ee45&o=&hp=1" target="_blank">Chalé</a>
+                </li>
+            </ul>
+                    <img src="https://www.kayak.com.br/rimg/himg/e1/5b/f8/expediav2-42996-f561b3-210999.jpg?width=836&height=607&crop=true" alt="Descrição da imagem 2" width="200" height="100" title="Clique para mais informações">
+                
+        </section>
+
+        <section>
+            <h2>
+                Pacotes
+            </h2>
+            <ul>
+                <li>
+                    <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSziTrSf_hkENSwKblj5N_9-2I-SFif2E0o6w&s" target="_blank">Itália</a>
+                </li>
+                <li>
+                    <a href="https://media.staticontent.com/media/pictures/bfb80462-7604-4711-8bfb-576e01508817" target="_blank">Estados Unidos</a>
+                </li>
+                <li>
+                    <a href="https://itaseguroviagem.com.br/wp-content/uploads/2024/04/shutterstock_2400952721-1024x682-1.webp" target="_blank">França</a>
+                </li>
+                <li>
+                    <a href="https://static.toiimg.com/thumb/msid-106381172,width-748,height-499,resizemode=4,imgsize-1894276/.jpg" target="_blank">Canadá</a>
+                </li>
+            </ul>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLLnZ395-Wz_vZpyscdz_cjz6NnJ-uxY9QvKvifSfaH6DFI5j3LYVWNb1CCW3w4bn-ylY&usqp=CAU" alt="Descrição da imagem 3" width="200" height="150" title="Clique para mais informações">
+                
+        </section>
+
+        <section>
+            <h2>
+                Passeios
+            </h2>
+            <ul>
+                <li>
+                    <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5e3Dn5FPaqRlqv1EEGXUUtsSMWQkAbKvpIg&s">Passeios de Trem</a>
+                </li>
+                <li>
+                    <a href="https://jdbalonismo.com.br/lovable-uploads/8ef46c14-aadb-4cd5-bcf9-d6813f737e89.png">Balão</a>
+                </li>
+                <li>
+                    <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtEq0M4aA5cu3K6R2GXPQ8DvUdWOFGe1frKA&s" target="_blank">Barco</a>
+                </li>
+                <li>
+                    <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNup-0sX6Z7ID0WHy-0LFlYruWk2ucf18A5Q&s" target="_blank">Asa Delta</a>
+                </li>
+            </ul>
+                    <img src="https://passeiorio.com.br/_next/image/?url=https%3A%2F%2Fadmin.passeiorio.com.br%2Fwp-content%2Fuploads%2F2024%2F03%2FLancha-angra-dos-Reis-e1719439274448.webp&w=3840&q=75" alt="Descrição da imagem 3" width="200" height="150" title="Clique para mais informações">
+                
+        </section>
+
+    </main>
+
+    <footer>
+            &copy; 2025 Voyager.Todos os direitos reservados.
+        </footer>
+</body>
+<script>
+    function mudarGrade () {
+        const principal = document.getElementById('principal')
+        principal.classList.add('modo-grade')
+    }
+    function mudarLista () {
+        const principal = document.getElementById('principal')
+        principal.classList.remove('modo-grade')
+    }
+    function mudarFundo () {
+        const principal = document.getElementById('body')
+        principal.classList.toggle('fundo-rosa')
+    }
+</script>
+</html>
